@@ -1,0 +1,321 @@
+*{
+    margin:				   0;
+    padding: 			   0;
+    box-sizing: 		   border-box;
+}
+
+body{
+    background-image: url('imagenes/Fondo_Marino_Juego.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    min-height: 100vh;
+    overflow: hidden;
+    margin: 0;
+    /* ✨ efecto de color submarino */
+    background-color: #0b2e4f;
+    font-family: 'Trebuchet MS', 'Verdana', sans-serif;
+}
+
+
+
+i{
+    color:				   red;
+}
+
+/* *****************************************************************/
+
+#idNave{
+    width: 70px;
+    height: 70px;
+    background-image: url('imagenes/Tortuguita_Juego.gif');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    bottom: 50px;
+    left: calc(50vw - 75px); /* centrado real */
+
+    /* ✨ glow acuático */
+    filter: drop-shadow(0 0 15px rgba(0,255,255,0.7));
+
+    /* ✨ flotación suave */
+    animation: flotar 3s ease-in-out infinite;
+}
+
+.disparo{
+    width: 12px;
+    height: 50px;
+
+    background: linear-gradient(to top, #00e5ff, #aaffff);
+    border-radius: 20px;
+
+    box-shadow: 0 0 20px #00f7ff;
+
+    position: absolute;
+}
+
+
+.asteroide{
+    width: 80px;
+    height: 80px;
+
+    background-image: url('imagenes/Burbuja_Juego.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    position: absolute;
+    top: 0;
+
+    /* ✨ brillo */
+    filter: drop-shadow(0 0 10px rgba(0,200,255,0.6));
+
+    /* ✨ leve movimiento */
+    animation: burbujaFloat 4s linear infinite;
+}
+
+@keyframes burbujaFloat {
+    0%   { transform: translateY(0px); }
+    50%  { transform: translateY(6px); }
+    100% { transform: translateY(0px); }
+}
+
+/* *****************************************************************/
+
+
+
+/* ✨ texto estilo juego */
+#idVidas,
+#idPuntajeDeAciertos,
+#idPuntajeDeErrores,
+#idNivel,
+#idTiempo,
+#idFormula{
+    font-family: 'Trebuchet MS', Verdana, sans-serif;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    text-shadow:
+        0 0 6px rgba(255,255,255,0.7),
+        0 0 12px rgba(0,200,255,0.4);
+}
+
+#idVidas
+{
+    position:  			   absolute;
+    top:       			   15px;      /* Posicion del renglon   (eje "y")  */
+    left:      			   10px;      /* Posicion de la columna (eje "x")  */
+   
+    color:                 #ffff00;   /*    Color de letra   */
+    font-family:           Verdana;
+    font-size:             1.2rem;  
+    font-weight:           bold;
+    text-align:            right;
+    
+}
+
+#idContarVidas
+{
+    color:				   #ffff00;    
+}
+
+#idPuntajeDeAciertos
+{
+
+    position:              absolute;
+    
+    top:                   35px; /* Posicion del renglon   (eje "y")  */
+    left:      		       10px; /* Posicion de la columna (eje "x")  */
+    
+    z-index:               10;
+
+    color:                 #0a524cbe;
+    
+    font-family:           Verdana;
+    font-size:             1.2rem;  
+    font-weight:           bold;
+    text-align:            right;
+}
+
+#idContarAciertos
+{
+    color:				   #0a524cbe;    
+}
+
+
+#idPuntajeDeErrores
+{
+    position:              absolute;
+    top:                   55px;      /* Posicion del renglon   (eje "y")  */
+    left:                  10px;      /* Posicion de la columna (eje "x")  */
+    
+    z-index:               10;
+
+    color:                 #ff555d;
+    
+    font-family:           Verdana;
+    font-size:             1.2rem;  
+    font-weight:           bold;
+    text-align:            right;
+}
+
+#idContarErrores
+{
+    color:				   #ff555d;    
+}
+
+#idNivel
+{
+    position:              absolute;
+    top:                   80px;      /* Posicion del renglon   (eje "y")  */
+    left:                  10px;      /* Posicion de la columna (eje "x")  */
+    
+    z-index:               10;
+
+    color:                 #ff3ef6;
+    
+    font-family:           Verdana;
+    font-size:             1.2rem;  
+    font-weight:           bold;
+    text-align:            right;
+}
+
+#idNumeroNivel
+{
+    color:				   #ff3ef6;    
+}
+
+
+
+
+
+#idTiempo{
+    position:   		   absolute;
+    top:        		   55px;       /*    Posicion del renglon   (eje "y")  */
+    left:       		   46%;        /*    Posicion de la columna (eje "x")  */
+          
+    color:                 #8e0277a8;     
+    font-family:           Verdana;
+    font-size:             1.2rem;  
+    font-weight:           bold;
+    text-align:            right;     
+}
+
+#idCronometro{
+    color:                 #8e0277a8;  
+}
+
+#idFormula
+{  
+    position:              absolute;
+
+    top:                   10px;       /*    Posicion del renglon   (eje "y")  */
+    left:                  43%;        /*    Posicion de la columna (eje "x")  */
+
+    z-index:               10;
+
+    color:                 #00d400;
+    font-family:           Verdana;
+    font-size:             1.2rem;    /* tamaño de letra */
+    font-weight:           bold;
+    text-align:            right;
+}
+
+
+#idExpresionMatematica
+{  
+    color:                 #00d400;    
+}
+
+/* ************************************************************ */
+
+#idLugarBarraDeEstado{
+    position:  			   absolute;
+    top:       			   35px;     /*  Posicion del renglon   (eje "y")  */
+    left:      			   40%;      /*  Posicion de la columna (eje "x")  */
+}  
+
+
+/* 🌊 barra base */
+#idBarraDeEstado{
+    width: 320px;
+    height: 22px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+/* fondo */
+#idBarraDeEstado::-webkit-meter-bar{
+    background: rgba(0, 80, 120, 0.6);
+    border-radius: 20px;
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.4);
+}
+
+/* progreso bueno */
+#idBarraDeEstado::-webkit-meter-optimum-value{
+    background: linear-gradient(
+        90deg,
+        #00e5ff,
+        #00ffd5,
+        #7cffcb
+    );
+    border-radius: 20px;
+    box-shadow:
+        0 0 12px rgba(0,255,255,0.6),
+        inset 0 0 8px rgba(255,255,255,0.4);
+}
+
+/* progreso malo */
+#idBarraDeEstado::-webkit-meter-suboptimum-value{
+    background: linear-gradient(
+        90deg,
+        #ff6b6b,
+        #ff3b3b
+    );
+    border-radius: 20px;
+}
+
+
+#idLugarBarraDeEstado::after{
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+
+    background-image:
+        radial-gradient(circle at 30% 50%, rgba(255,255,255,0.25) 2px, transparent 3px),
+        radial-gradient(circle at 70% 40%, rgba(255,255,255,0.18) 2px, transparent 3px);
+
+    animation: barraBubbles 5s linear infinite;
+}
+
+@keyframes barraBubbles{
+    from { transform: translateY(0); }
+    to   { transform: translateY(-15px); }
+}
+
+body::after{
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+
+    background-image:
+        radial-gradient(circle at 20% 80%, rgba(255,255,255,0.15) 2px, transparent 3px),
+        radial-gradient(circle at 70% 30%, rgba(255,255,255,0.12) 2px, transparent 3px),
+        radial-gradient(circle at 40% 60%, rgba(255,255,255,0.10) 2px, transparent 3px);
+
+    animation: bubblesBg 20s linear infinite;
+}
+
+@keyframes bubblesBg{
+    from { transform: translateY(0); }
+    to   { transform: translateY(-200px); }
+}
+
+@keyframes flotar {
+    0%   { transform: translateY(0px); }
+    50%  { transform: translateY(-6px); }
+    100% { transform: translateY(0px); }
+}

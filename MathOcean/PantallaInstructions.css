@@ -1,0 +1,49 @@
+body {
+  background-image: url("imagenes/Fondo_Marino_instrucciones.png");
+  background-size: cover; 
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; 
+  min-height: 100vh;
+  margin: 0;
+}
+/*-------------------------------------------------*/
+.img-Instructions {
+  width: min(85%, 900px);
+  height: auto;
+  display: block;
+  margin: 80px auto;
+  background-attachment: fixed; 
+}
+
+/*-------------------------------------------------*/
+
+.btn-Play2 {
+  display: flex;
+  justify-content: center;
+  margin-top: -280px;
+  position: relative;
+}
+
+.btn-Play2 img {
+  width: 350px;
+  cursor: pointer;
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.btn-Play2 img:hover {
+  transform: scale(1.12);
+  filter: drop-shadow(0 0 15px rgb(255, 149, 0));
+}
+
+@keyframes flotar {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.btn-Play2 img{
+  animation: flotar 2.5s ease-in-out infinite;
+}
+
+

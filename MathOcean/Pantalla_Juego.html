@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+	<head>
+		<meta 		charset    = "UTF-8">
+		<meta 		http-equiv = "X-UA-Compatible"    content = "IE=edge">
+		<meta 		name       = "viewport" 		  content = "width=device-width, initial-scale=1.0">
+		<title>      MathOcean          </title>
+		
+		<link       href = "Style.css"  rel = "stylesheet"  type = "text/css" />
+		<script     src  = "Script_MathOcean.js">	  </script>
+		
+		
+	</head>
+	<body>
+        
+    <!-- aquí van vidas, aciertos, etc -->
+
+		  <!-- Creamos el entorno del juego -->
+			<div class="entornoDelJuego">
+                <div class="hudPanel">
+                    <span    id     = "idVidas">			     Vidas:		        <i id = "idContarVidas" >           20 </i>	</span>
+                    <span    id     = "idPuntajeDeAciertos">     Aciertos:  	    <i id = "idContarAciertos" >        0 </i>	</span>	
+                    <span    id     = "idPuntajeDeErrores">      Desaciertos:       <i id = "idContarErrores" >         0 </i>  </span>						
+                    <span    id     = "idTiempo">		         Tiempo:		    <i id = "idCronometro" >            0 </i>	</span>				
+                    <span    id     = "idFormula">               Expresi&oacute;n:  <i id = "idExpresionMatematica" >     </i>  </span>
+                    <span    id     = "idNivel">                 Nivel:  <i id = "idNumeroNivel" >           1 </i>  </span>   
+                </div>
+                    <span    id     = "idLugarBarraDeEstado">		<meter   id     = "idBarraDeEstado"  value = "0" min =	0  max =	100    low =  0  high =	100  >  </meter>   </span>
+                            
+                    <span    id     = "idNave">			</span>
+						
+				<audio   id     = "idSonidoLaser"       		  src    = "Sonidos/disparo.mp3"             >		    </audio>
+				<audio   id     = "idSonidoExplosion"   		  src    = "Sonidos/explota.mp3"             >	        </audio>				
+				<audio   id     = "idSonidoAsteriodeCorrecto"     src    = "Sonidos/asteroideCorrecto.mp3"  >           </audio>
+				<audio   id     = "idSonidoAsteriodeIncorrecto"   src    = "Sonidos/estrellarse.mp3"         >           </audio>	
+				<audio   id     = "idSonidoDeFondo"               src    = "Sonidos/Sonido_Juego1.mp3" autoplay loop  >   </audio>	
+				<audio   id     = "idSonidoDeFinDelJuego"         src    = "Sonidos/finDelJuego.mp3"        >           </audio>						
+				<audio   id     = "idSonidoCambioDeNivel"         src    = "Sonidos/sonidoCambioDeNivel.mp3" >           </audio>	
+				
+							
+            </div>
+
+	</body>
+</html>
